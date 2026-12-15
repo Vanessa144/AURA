@@ -9,3 +9,10 @@ argon2-cffi
 email-validator
 PyJWT
 google-auth[requests]
+
+google-api-python-client
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+pymysql
+cryptography
