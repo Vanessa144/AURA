@@ -6,7 +6,7 @@
 
 ## Sobre o Projeto
 
-O **AURA** foi desenvolvido como Projeto Integrador do curso de **Análise e Desenvolvimento de Sistemas** da **Faculdade Princesa do Oeste** (4º Semestre — Turma A). 
+O **AURA** foi desenvolvido como Projeto Integrador do curso de **Análise e Desenvolvimento de Sistemas** da **Faculdade Princesa do Oeste** (4º Semestre —). 
 
 O sistema busca solucionar a dificuldade de organização da rotina diária — especialmente relacionada a estudos e trabalho — oferecendo uma interface acolhedora, responsiva e intuitiva para planejamento de tarefas e acompanhamento de metas.
 
