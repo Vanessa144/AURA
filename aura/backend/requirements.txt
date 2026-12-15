@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pymysql
+cryptography
+pydantic-settings
+python-dotenv
+argon2-cffi
+email-validator
+PyJWT
+google-auth[requests]

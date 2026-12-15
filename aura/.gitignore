@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+certs/
+node_modules/
+dist/

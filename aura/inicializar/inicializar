@@ -1,0 +1,21 @@
+
+para gerar os certificados do https ainda na pasta aura
+.\scripts\gerar-certificados.ps1
+
+(Rode o backend (terminal 1):)
+
+cd backend
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+copy .env.example .env
+python run_dev.py
+
+(terminal 2)
+
+cd frontend
+npm install
+copy .env.example .env
+npm run dev
+
