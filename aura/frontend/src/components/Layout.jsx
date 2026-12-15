@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { NavLink, Outlet, useLocation } from "react-router-dom";
 import Icon from "./Icon.jsx";
+import Notifications from "./Notifications.jsx";
 import { api } from "../api.js";
 import { useAuth } from "../auth.jsx";
 
@@ -61,6 +62,7 @@ export default function Layout() {
       </aside>
 
       <main className="conteudo">
+        <Notifications />
         <Outlet context={{ categorias }} />
       </main>
     </div>
